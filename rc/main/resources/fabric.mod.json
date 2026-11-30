@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimate_metals",
+  "version": "${version}",
+  "name": "Ultimate Metals",
+  "description": "A starter Fabric mod project for five new metal families.",
+  "authors": ["Ultimate Metals Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.ultimatemetals.UltimateMetals"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
